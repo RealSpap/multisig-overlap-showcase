@@ -4,7 +4,7 @@ Extension of Part 1 to Optimism's Superchain (OP Mainnet, Base, Mode, Unichain, 
 
 ### Method
 
-265 distinct multisig addresses across 255 protocol/chain deployments, checked directly on-chain (311 Gnosis Safe readings plus 11 readings of custom, non-Gnosis multisigs) (see [Methodology at a glance](method.md#methodology-at-a-glance) above). This also covers who controls the 13 tracked chains themselves at the L1 (Ethereum mainnet) level, not just the dapps deployed on them: a real Gnosis Safe was confirmed as the ProxyAdminOwner on all 13, with World Chain's separate SystemConfigOwner the sole exception, a bare EOA rather than a Safe.
+265 distinct multisig addresses across 255 protocol/chain deployments, checked directly on-chain (311 Gnosis Safe readings plus 11 readings of custom, non-Gnosis multisigs) (see [Methodology at a glance](method.md#methodology-at-a-glance)). This also covers who controls the 13 tracked chains themselves at the L1 (Ethereum mainnet) level, not just the dapps deployed on them: a real Gnosis Safe was confirmed as the ProxyAdminOwner on all 13, with World Chain's separate SystemConfigOwner the sole exception, a bare EOA rather than a Safe.
 
 **The 2026-09-17 update added 4 new protocols** (LI.FI, Threshold Network/tBTC, Kelp DAO rsETH, Coinbase cbETH) plus extensions of 4 already-tracked protocols (Velodrome Superchain, Compound III, Morpho Blue, Lido Emergency Brakes) onto more chains, and the 2026-09-16 update added Pendle's governance/dev/treasury Safes. See Findings below for the one new cross-protocol case the 2026-09-17 update surfaced (Kelp DAO / Stader Labs).
 

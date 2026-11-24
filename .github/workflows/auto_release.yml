@@ -1,6 +1,6 @@
 name: Auto Release
 
-# One dated release per day on which README.md changes on main.
+# One dated release per day on which README.md, FACTS.md or a page in docs/ changes on main.
 # Release notes are a fixed neutral line; commit messages are not copied.
 
 on:
@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - README.md
+      - FACTS.md
+      - docs/**
   workflow_dispatch: {}
 
 permissions:

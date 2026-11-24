@@ -6,7 +6,7 @@ Findings and on-chain sources are always public, and free to reuse with credit (
 
 ## About
 
-About this research program: see [methodology](https://realspap.github.io/methodology.html).
+About this research program: see [methodology](https://realspap.github.io/method.html#disclaimer).
 
 Related work: the sibling project [onchain-postmortems](https://github.com/RealSpap/onchain-postmortems) applies the same discipline to DeFi security incidents; see that repo's own at-a-glance table for the current incident count, recomputed loss total, and corrections made, rather than duplicating fast-moving figures here that would only go stale again.
 
@@ -14,7 +14,7 @@ Interested in this method for your own protocol or portfolio? DM [@RealSpap](htt
 
 ## License
 
-Findings, data and documentation: [CC BY 4.0](../LICENSE). Reuse them freely, including commercially, with credit to RealSpap and a link to this repository. Scripts and workflows (`scripts/`, `.github/`): [MIT](../LICENSE-CODE). The private tooling that produces the findings is not part of this repository. Program-wide notes: [methodology](https://realspap.github.io/methodology.html).
+Findings, data and documentation: [CC BY 4.0](../LICENSE). Reuse them freely, including commercially, with credit to RealSpap and a link to this repository. Scripts and workflows (`scripts/`, `.github/`): [MIT](../LICENSE-CODE). The private tooling that produces the findings is not part of this repository. Program-wide notes: [methodology](https://realspap.github.io/method.html#disclaimer).
 
 ## Get notified
 
