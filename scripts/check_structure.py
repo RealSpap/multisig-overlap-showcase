@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Refuse a repository layout that has drifted from the one written in tools/structure.json.
+"""Refuse a repository layout that has drifted from the one written in scripts/structure.json.
 
 Reusable: the rules live in the JSON file, this script only applies them. Generic copy for the RealSpap public repositories: incident rules are skipped when incident_parent is null; README ceiling and dash check added.
-Run from anywhere:   python3 tools/check_structure.py [--root DIR] [--config FILE]
+Run from anywhere:   python3 scripts/check_structure.py [--root DIR] [--config FILE]
 Exit code 0 = layout accepted; 1 = at least one violation (each one is printed).
 
 The files checked are the ones git lists (tracked, plus untracked and not ignored); outside a git checkout

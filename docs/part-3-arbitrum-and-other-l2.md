@@ -193,7 +193,7 @@ Two new real Safes never seen before in this research were also confirmed on Ber
 
 #### Mantle
 
-Mantle (about $95M chain-level TVL at research time; see above for why Mantle, Blast, and Sonic are second-tier chains) produced a respectable haul of real, disclosed multisigs.
+Mantle (about $95M chain-level TVL at research time; the opening list of this Part says why Mantle, Blast, and Sonic are second-tier chains) produced a respectable haul of real, disclosed multisigs.
 
 <details>
 <summary>Show all 4 cases</summary>
@@ -255,7 +255,7 @@ Two new real Safes never seen before in this research were also confirmed on Son
 - An on-chain event replay covers all 11 of Part 3's tracked chains (full raw-logs coverage, unlike Part 2's partial coverage). Within Part 3 alone it finds one cross-protocol signer overlap, Kelp DAO / Stader Labs (see Method above); every other Part 3 signal is cross-Part or cross-chain. It has not yet been re-run for the 8 Safes added on 2026-09-30, which are confirmed by direct on-chain reads.
 - Radiant Capital's BNB Chain PoolAdmin finding is a partial signer match (7 of 11), not a full identical set: read it as "shares most of its signers with," not "is the same Safe as."
 - API3's manager multisig address is chain-invariant and was tested directly via `getOwners()` on zkSync Era, Berachain, and Blast specifically, since API3's own deployment registry does not list a folder for any of the three; the address still resolves to a real, matching Safe (fully on Berachain and Blast, partially on zkSync Era), a slightly different sourcing standard than the other chains, where an explicit per-chain deployment file exists.
-- Mantle, Blast, and Sonic are second-tier chains (see above for why); Blast in particular is a genuinely weak, low-signal result (see Blast section) rather than forced to look comparable to Mantle or Sonic.
+- Mantle, Blast, and Sonic are second-tier chains (the opening list of this Part says why); Blast in particular is a genuinely weak, low-signal result (see [the Blast section](#blast)) rather than forced to look comparable to Mantle or Sonic.
 - Silo Finance's SiloFactory owner resolving to a bare externally-owned address on Mantle and Sonic is a genuine per-chain finding, not a claim about Silo's security posture generally (see Mantle section above).
 - Several of the Safe addresses used across Part 3 were derived by a second on-chain call (`owner()`, or a role-specific getter) rather than read directly from a published multisig list; each derivation is individually logged and cross-checked before use.
 
