@@ -6,7 +6,7 @@
 
 ### Findings
 
-8 addresses hold signer power on 2+ independent protocols, sorted by how many protocols each one touches. Every seat was checked against the protocols' own public signer disclosures; the named mapping is not published here. 7 of the 8 match such a disclosure; for the eighth, no public source was found:
+8 addresses hold signer power on 2+ independent protocols, sorted by how many protocols each one touches. The other shared-infrastructure and signer-overlap cases listed below are counted separately and are not part of this 8. Every seat was checked against the protocols' own public signer disclosures; the named mapping is not published here. 7 of the 8 match such a disclosure; for the eighth, no public source was found:
 
 | Rank | Key | Protocols | Reach |
 |---|---|---|---|
