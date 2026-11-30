@@ -1,6 +1,6 @@
 {
  "schema": "multisig-overlap-facts/1",
- "read_utc": "2026-11-24T11:50:52Z",
+ "read_utc": "2026-11-30T16:31:21Z",
  "facts": [
   {
    "id": "curve-emergency-dao-ethereum",
@@ -9,9 +9,9 @@
    "chain_id": 1,
    "address": "0x467947ee34af926cf1dcac093870f613c96b1e0c",
    "block": {
-    "number": 26484820,
-    "hash": "0xb652053ab8b68552f51d8bbb508d81266499b2cc8c631aca9b3d998f7d207c04",
-    "time_utc": "2026-11-24T11:48:35Z"
+    "number": 26529293,
+    "hash": "0x40690d363c6e45adef778e412428bbfaef3f50f77d9a4608fc9cda895b34d98a",
+    "time_utc": "2026-11-30T16:28:59Z"
    },
    "threshold": 5,
    "owners": [
@@ -26,10 +26,10 @@
     "0xdaa094a0ed166fedf8a0a4310f3f74a1e96f9195"
    ],
    "replay": "python3 scripts/prove.py --fact curve-emergency-dao-ethereum",
-   "cast": "cast call 0x467947ee34af926cf1dcac093870f613c96b1e0c \"getThreshold()(uint256)\" --rpc-url https://ethereum-rpc.publicnode.com --block 26484820 ; cast call 0x467947ee34af926cf1dcac093870f613c96b1e0c \"getOwners()(address[])\" --rpc-url https://ethereum-rpc.publicnode.com --block 26484820",
-   "expires_utc": "2026-12-08",
+   "cast": "cast call 0x467947ee34af926cf1dcac093870f613c96b1e0c \"getThreshold()(uint256)\" --rpc-url https://ethereum-rpc.publicnode.com --block 26529293 ; cast call 0x467947ee34af926cf1dcac093870f613c96b1e0c \"getOwners()(address[])\" --rpc-url https://ethereum-rpc.publicnode.com --block 26529293",
+   "expires_utc": "2026-12-14",
    "read": "read",
-   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-24T11:50:52Z"
+   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-30T16:31:21Z"
   },
   {
    "id": "curve-emergency-dao-same-address-ethereum",
@@ -38,9 +38,9 @@
    "chain_id": 1,
    "address": "0x6d447e544d01a59cb0774763bf15526574cfffed",
    "block": {
-    "number": 26484820,
-    "hash": "0xb652053ab8b68552f51d8bbb508d81266499b2cc8c631aca9b3d998f7d207c04",
-    "time_utc": "2026-11-24T11:48:35Z"
+    "number": 26529293,
+    "hash": "0x40690d363c6e45adef778e412428bbfaef3f50f77d9a4608fc9cda895b34d98a",
+    "time_utc": "2026-11-30T16:28:59Z"
    },
    "threshold": 5,
    "owners": [
@@ -55,10 +55,10 @@
     "0xdaa094a0ed166fedf8a0a4310f3f74a1e96f9195"
    ],
    "replay": "python3 scripts/prove.py --fact curve-emergency-dao-same-address-ethereum",
-   "cast": "cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getThreshold()(uint256)\" --rpc-url https://ethereum-rpc.publicnode.com --block 26484820 ; cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getOwners()(address[])\" --rpc-url https://ethereum-rpc.publicnode.com --block 26484820",
-   "expires_utc": "2026-12-08",
+   "cast": "cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getThreshold()(uint256)\" --rpc-url https://ethereum-rpc.publicnode.com --block 26529293 ; cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getOwners()(address[])\" --rpc-url https://ethereum-rpc.publicnode.com --block 26529293",
+   "expires_utc": "2026-12-14",
    "read": "read",
-   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-24T11:50:52Z"
+   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-30T16:31:21Z"
   },
   {
    "id": "convex-multisig-ethereum",
@@ -67,9 +67,9 @@
    "chain_id": 1,
    "address": "0xa3c5a1e09150b75ff251c1a7815a07182c3de2fb",
    "block": {
-    "number": 26484820,
-    "hash": "0xb652053ab8b68552f51d8bbb508d81266499b2cc8c631aca9b3d998f7d207c04",
-    "time_utc": "2026-11-24T11:48:35Z"
+    "number": 26529293,
+    "hash": "0x40690d363c6e45adef778e412428bbfaef3f50f77d9a4608fc9cda895b34d98a",
+    "time_utc": "2026-11-30T16:28:59Z"
    },
    "threshold": 3,
    "owners": [
@@ -80,10 +80,10 @@
     "0xf7bd34dd44b92fb2f9c3d2e31aaad06570a853a6"
    ],
    "replay": "python3 scripts/prove.py --fact convex-multisig-ethereum",
-   "cast": "cast call 0xa3c5a1e09150b75ff251c1a7815a07182c3de2fb \"getThreshold()(uint256)\" --rpc-url https://ethereum-rpc.publicnode.com --block 26484820 ; cast call 0xa3c5a1e09150b75ff251c1a7815a07182c3de2fb \"getOwners()(address[])\" --rpc-url https://ethereum-rpc.publicnode.com --block 26484820",
-   "expires_utc": "2026-12-08",
+   "cast": "cast call 0xa3c5a1e09150b75ff251c1a7815a07182c3de2fb \"getThreshold()(uint256)\" --rpc-url https://ethereum-rpc.publicnode.com --block 26529293 ; cast call 0xa3c5a1e09150b75ff251c1a7815a07182c3de2fb \"getOwners()(address[])\" --rpc-url https://ethereum-rpc.publicnode.com --block 26529293",
+   "expires_utc": "2026-12-14",
    "read": "read",
-   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-24T11:50:52Z"
+   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-30T16:31:21Z"
   },
   {
    "id": "resupply-main-multisig-ethereum",
@@ -92,9 +92,9 @@
    "chain_id": 1,
    "address": "0xfe11a5009f2121622271e7dd0fd470264e076af6",
    "block": {
-    "number": 26484820,
-    "hash": "0xb652053ab8b68552f51d8bbb508d81266499b2cc8c631aca9b3d998f7d207c04",
-    "time_utc": "2026-11-24T11:48:35Z"
+    "number": 26529293,
+    "hash": "0x40690d363c6e45adef778e412428bbfaef3f50f77d9a4608fc9cda895b34d98a",
+    "time_utc": "2026-11-30T16:28:59Z"
    },
    "threshold": 3,
    "owners": [
@@ -105,10 +105,10 @@
     "0xbd0a74e51729a4d0b92742e67183c4cbc97bca92"
    ],
    "replay": "python3 scripts/prove.py --fact resupply-main-multisig-ethereum",
-   "cast": "cast call 0xfe11a5009f2121622271e7dd0fd470264e076af6 \"getThreshold()(uint256)\" --rpc-url https://ethereum-rpc.publicnode.com --block 26484820 ; cast call 0xfe11a5009f2121622271e7dd0fd470264e076af6 \"getOwners()(address[])\" --rpc-url https://ethereum-rpc.publicnode.com --block 26484820",
-   "expires_utc": "2026-12-08",
+   "cast": "cast call 0xfe11a5009f2121622271e7dd0fd470264e076af6 \"getThreshold()(uint256)\" --rpc-url https://ethereum-rpc.publicnode.com --block 26529293 ; cast call 0xfe11a5009f2121622271e7dd0fd470264e076af6 \"getOwners()(address[])\" --rpc-url https://ethereum-rpc.publicnode.com --block 26529293",
+   "expires_utc": "2026-12-14",
    "read": "read",
-   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-24T11:50:52Z"
+   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-30T16:31:21Z"
   },
   {
    "id": "stakedao-treasury-ethereum",
@@ -117,9 +117,9 @@
    "chain_id": 1,
    "address": "0xf930ebbd05ef8b25b1797b9b2109ddc9b0d43063",
    "block": {
-    "number": 26484820,
-    "hash": "0xb652053ab8b68552f51d8bbb508d81266499b2cc8c631aca9b3d998f7d207c04",
-    "time_utc": "2026-11-24T11:48:35Z"
+    "number": 26529293,
+    "hash": "0x40690d363c6e45adef778e412428bbfaef3f50f77d9a4608fc9cda895b34d98a",
+    "time_utc": "2026-11-30T16:28:59Z"
    },
    "threshold": 3,
    "owners": [
@@ -130,10 +130,10 @@
     "0xf2875cb91c35e0ddc9b76b15e2aae236d393efff"
    ],
    "replay": "python3 scripts/prove.py --fact stakedao-treasury-ethereum",
-   "cast": "cast call 0xf930ebbd05ef8b25b1797b9b2109ddc9b0d43063 \"getThreshold()(uint256)\" --rpc-url https://ethereum-rpc.publicnode.com --block 26484820 ; cast call 0xf930ebbd05ef8b25b1797b9b2109ddc9b0d43063 \"getOwners()(address[])\" --rpc-url https://ethereum-rpc.publicnode.com --block 26484820",
-   "expires_utc": "2026-12-08",
+   "cast": "cast call 0xf930ebbd05ef8b25b1797b9b2109ddc9b0d43063 \"getThreshold()(uint256)\" --rpc-url https://ethereum-rpc.publicnode.com --block 26529293 ; cast call 0xf930ebbd05ef8b25b1797b9b2109ddc9b0d43063 \"getOwners()(address[])\" --rpc-url https://ethereum-rpc.publicnode.com --block 26529293",
+   "expires_utc": "2026-12-14",
    "read": "read",
-   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-24T11:50:52Z"
+   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-30T16:31:21Z"
   },
   {
    "id": "curve-emergency-dao-optimism",
@@ -142,9 +142,9 @@
    "chain_id": 10,
    "address": "0x6d447e544d01a59cb0774763bf15526574cfffed",
    "block": {
-    "number": 159961125,
-    "hash": "0x5f7f8dd6e96fb9a88c36a2e40e88af41b16e24bf805eb43e99440acc19cfd33c",
-    "time_utc": "2026-11-24T11:50:27Z"
+    "number": 160228739,
+    "hash": "0x4efa035ace1433fd22ca88ac30455147eea83f09617af144e2f26e189111df84",
+    "time_utc": "2026-11-30T16:30:55Z"
    },
    "threshold": 5,
    "owners": [
@@ -159,10 +159,10 @@
     "0xdaa094a0ed166fedf8a0a4310f3f74a1e96f9195"
    ],
    "replay": "python3 scripts/prove.py --fact curve-emergency-dao-optimism",
-   "cast": "cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getThreshold()(uint256)\" --rpc-url https://mainnet.optimism.io --block 159961125 ; cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getOwners()(address[])\" --rpc-url https://mainnet.optimism.io --block 159961125",
-   "expires_utc": "2026-12-08",
+   "cast": "cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getThreshold()(uint256)\" --rpc-url https://mainnet.optimism.io --block 160228739 ; cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getOwners()(address[])\" --rpc-url https://mainnet.optimism.io --block 160228739",
+   "expires_utc": "2026-12-14",
    "read": "read",
-   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-24T11:50:52Z"
+   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-30T16:31:21Z"
   },
   {
    "id": "sablier-comptroller-admin-optimism",
@@ -171,9 +171,9 @@
    "chain_id": 10,
    "address": "0x58290bbdb51a4c6b022a81e9cded24be19ca57fd",
    "block": {
-    "number": 159961125,
-    "hash": "0x5f7f8dd6e96fb9a88c36a2e40e88af41b16e24bf805eb43e99440acc19cfd33c",
-    "time_utc": "2026-11-24T11:50:27Z"
+    "number": 160228739,
+    "hash": "0x4efa035ace1433fd22ca88ac30455147eea83f09617af144e2f26e189111df84",
+    "time_utc": "2026-11-30T16:30:55Z"
    },
    "threshold": 1,
    "owners": [
@@ -183,10 +183,10 @@
     "0xf8878b974ba5b05b499eade4112e13832e21eb19"
    ],
    "replay": "python3 scripts/prove.py --fact sablier-comptroller-admin-optimism",
-   "cast": "cast call 0x58290bbdb51a4c6b022a81e9cded24be19ca57fd \"getThreshold()(uint256)\" --rpc-url https://mainnet.optimism.io --block 159961125 ; cast call 0x58290bbdb51a4c6b022a81e9cded24be19ca57fd \"getOwners()(address[])\" --rpc-url https://mainnet.optimism.io --block 159961125",
-   "expires_utc": "2026-12-08",
+   "cast": "cast call 0x58290bbdb51a4c6b022a81e9cded24be19ca57fd \"getThreshold()(uint256)\" --rpc-url https://mainnet.optimism.io --block 160228739 ; cast call 0x58290bbdb51a4c6b022a81e9cded24be19ca57fd \"getOwners()(address[])\" --rpc-url https://mainnet.optimism.io --block 160228739",
+   "expires_utc": "2026-12-14",
    "read": "read",
-   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-24T11:50:52Z"
+   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-30T16:31:21Z"
   },
   {
    "id": "curve-emergency-dao-base",
@@ -195,9 +195,9 @@
    "chain_id": 8453,
    "address": "0x6d447e544d01a59cb0774763bf15526574cfffed",
    "block": {
-    "number": 61653358,
-    "hash": "0x2bb4938e060742d3a8377a48a7d53ffede54e412b57239c8b30b77256b3dd11e",
-    "time_utc": "2026-11-24T11:50:47Z"
+    "number": 64329499,
+    "hash": "0xdb94a519e912da0e404677a1f91d82104724f0b7be86f4638daeec6c7650f900",
+    "time_utc": "2026-11-30T16:31:15Z"
    },
    "threshold": 5,
    "owners": [
@@ -212,10 +212,10 @@
     "0xdaa094a0ed166fedf8a0a4310f3f74a1e96f9195"
    ],
    "replay": "python3 scripts/prove.py --fact curve-emergency-dao-base",
-   "cast": "cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getThreshold()(uint256)\" --rpc-url https://mainnet.base.org --block 61653358 ; cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getOwners()(address[])\" --rpc-url https://mainnet.base.org --block 61653358",
-   "expires_utc": "2026-12-08",
+   "cast": "cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getThreshold()(uint256)\" --rpc-url https://mainnet.base.org --block 64329499 ; cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getOwners()(address[])\" --rpc-url https://mainnet.base.org --block 64329499",
+   "expires_utc": "2026-12-14",
    "read": "read",
-   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-24T11:50:52Z"
+   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-30T16:31:21Z"
   },
   {
    "id": "sablier-comptroller-admin-base",
@@ -224,9 +224,9 @@
    "chain_id": 8453,
    "address": "0x58290bbdb51a4c6b022a81e9cded24be19ca57fd",
    "block": {
-    "number": 61653358,
-    "hash": "0x2bb4938e060742d3a8377a48a7d53ffede54e412b57239c8b30b77256b3dd11e",
-    "time_utc": "2026-11-24T11:50:47Z"
+    "number": 64329499,
+    "hash": "0xdb94a519e912da0e404677a1f91d82104724f0b7be86f4638daeec6c7650f900",
+    "time_utc": "2026-11-30T16:31:15Z"
    },
    "threshold": 2,
    "owners": [
@@ -236,10 +236,10 @@
     "0xf8878b974ba5b05b499eade4112e13832e21eb19"
    ],
    "replay": "python3 scripts/prove.py --fact sablier-comptroller-admin-base",
-   "cast": "cast call 0x58290bbdb51a4c6b022a81e9cded24be19ca57fd \"getThreshold()(uint256)\" --rpc-url https://mainnet.base.org --block 61653358 ; cast call 0x58290bbdb51a4c6b022a81e9cded24be19ca57fd \"getOwners()(address[])\" --rpc-url https://mainnet.base.org --block 61653358",
-   "expires_utc": "2026-12-08",
+   "cast": "cast call 0x58290bbdb51a4c6b022a81e9cded24be19ca57fd \"getThreshold()(uint256)\" --rpc-url https://mainnet.base.org --block 64329499 ; cast call 0x58290bbdb51a4c6b022a81e9cded24be19ca57fd \"getOwners()(address[])\" --rpc-url https://mainnet.base.org --block 64329499",
+   "expires_utc": "2026-12-14",
    "read": "read",
-   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-24T11:50:52Z"
+   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-30T16:31:21Z"
   },
   {
    "id": "curve-emergency-dao-arbitrum",
@@ -248,9 +248,9 @@
    "chain_id": 42161,
    "address": "0x6d447e544d01a59cb0774763bf15526574cfffed",
    "block": {
-    "number": 527108747,
-    "hash": "0x13676cd0d71b55eac3b33c4311078b74868846684078cad2921887c8ebf8fed3",
-    "time_utc": "2026-11-24T11:50:47Z"
+    "number": 528897062,
+    "hash": "0x22a6634d8de348b39dc45095b0558aebcedeafdf3ae77112f2194f4c2f233917",
+    "time_utc": "2026-11-30T16:31:15Z"
    },
    "threshold": 5,
    "owners": [
@@ -265,10 +265,10 @@
     "0xdaa094a0ed166fedf8a0a4310f3f74a1e96f9195"
    ],
    "replay": "python3 scripts/prove.py --fact curve-emergency-dao-arbitrum",
-   "cast": "cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getThreshold()(uint256)\" --rpc-url https://arb1.arbitrum.io/rpc --block 527108747 ; cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getOwners()(address[])\" --rpc-url https://arb1.arbitrum.io/rpc --block 527108747",
-   "expires_utc": "2026-12-08",
+   "cast": "cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getThreshold()(uint256)\" --rpc-url https://arb1.arbitrum.io/rpc --block 528897062 ; cast call 0x6d447e544d01a59cb0774763bf15526574cfffed \"getOwners()(address[])\" --rpc-url https://arb1.arbitrum.io/rpc --block 528897062",
+   "expires_utc": "2026-12-14",
    "read": "read",
-   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-24T11:50:52Z"
+   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-30T16:31:21Z"
   },
   {
    "id": "odos-router-owner-arbitrum",
@@ -277,9 +277,9 @@
    "chain_id": 42161,
    "address": "0x498292dc123f19bdbc109081f6cf1d0e849a9daf",
    "block": {
-    "number": 527108747,
-    "hash": "0x13676cd0d71b55eac3b33c4311078b74868846684078cad2921887c8ebf8fed3",
-    "time_utc": "2026-11-24T11:50:47Z"
+    "number": 528897062,
+    "hash": "0x22a6634d8de348b39dc45095b0558aebcedeafdf3ae77112f2194f4c2f233917",
+    "time_utc": "2026-11-30T16:31:15Z"
    },
    "threshold": 1,
    "owners": [
@@ -291,10 +291,10 @@
     "0xfc087ccba6fc95a3d60356f664ee29f3458472cd"
    ],
    "replay": "python3 scripts/prove.py --fact odos-router-owner-arbitrum",
-   "cast": "cast call 0x498292dc123f19bdbc109081f6cf1d0e849a9daf \"getThreshold()(uint256)\" --rpc-url https://arb1.arbitrum.io/rpc --block 527108747 ; cast call 0x498292dc123f19bdbc109081f6cf1d0e849a9daf \"getOwners()(address[])\" --rpc-url https://arb1.arbitrum.io/rpc --block 527108747",
-   "expires_utc": "2026-12-08",
+   "cast": "cast call 0x498292dc123f19bdbc109081f6cf1d0e849a9daf \"getThreshold()(uint256)\" --rpc-url https://arb1.arbitrum.io/rpc --block 528897062 ; cast call 0x498292dc123f19bdbc109081f6cf1d0e849a9daf \"getOwners()(address[])\" --rpc-url https://arb1.arbitrum.io/rpc --block 528897062",
+   "expires_utc": "2026-12-14",
    "read": "read",
-   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-24T11:50:52Z"
+   "read_by": "2 public RPC endpoints, identical answers, read 2026-11-30T16:31:21Z"
   }
  ],
  "overlaps": [
