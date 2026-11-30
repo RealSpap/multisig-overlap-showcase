@@ -19,3 +19,11 @@ Findings, data and documentation: [CC BY 4.0](../LICENSE). Reuse them freely, in
 ## Get notified
 
 Each research update that changes the README is published as a dated release. Subscribe to the [releases feed](https://github.com/RealSpap/multisig-overlap-showcase/releases.atom) in any feed reader (no account needed), or, with a GitHub account, click Watch, then Custom, then Releases.
+
+## Badges
+
+The README does not show these three badges. The protocol badge reads `badge-data-total.json`.
+
+![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-blue) ![Code: MIT](https://img.shields.io/badge/code-MIT-blue)
+![Protocols checked (All parts)](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FRealSpap%2Fmultisig-overlap-showcase%2Fmain%2Fbadge-data-total.json)
+[![Check your Safe: free tool](https://img.shields.io/badge/check%20your%20safe-free%20tool-orange)](https://realspap.github.io/tools/check-your-safe.html)
