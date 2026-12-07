@@ -36,7 +36,7 @@ A first pilot pass, deliberately mixing protocols never touched by this research
 
 | Protocol | What was found | Already tracked as |
 |---|---|---|
-| **Compound III**, pauseGuardian | Identical 9-owner set as Compound's own Ethereum mainnet pauseGuardian and Compound III's Base Pause Guardian. One of the 9 is the same pseudonymous signer already linking Compound III's Base Pause Guardian to Resolv | Part 1 + Part 2 |
+| **Compound III**, pauseGuardian | Identical 9-owner set as Compound's own Ethereum mainnet pauseGuardian and Compound III's Base Pause Guardian. One of the 9 is the same pseudonymous signer already linking Compound III's Base Pause Guardian to Resolv (now 5-of-11 with 11 owners, read 7 Dec 2026; see the correction below the first table) | Part 1 + Part 2 |
 | **Curve Finance**, Emergency DAO | Deployed at the literal same Safe contract address already used on Ethereum mainnet and the 6 Superchain chains this research tracks. One of the 9 owners is Key B, already listed for Convex, Prisma, Votium, and Curve's own mainnet Emergency DAO Safe: an institutionally expected link given Convex is built directly on Curve | Part 1 + Part 2 *(re-read on 2026-11-02: unchanged address and unchanged 5-of-9 threshold; two of the nine owners were replaced between 15 and 31 October 2026, the same two on every chain; Key B is not one of the two who left)* |
 | **Aave V3**, GOVERNANCE_GUARDIAN | Identical 9-owner set as Aave V3's own governance-guardian Safe on BOB, at a different Safe address | Part 2 |
 | **1inch**, Aggregation Router V6 owner | Identical 5-owner set already shared, at one single literal address, across mainnet, Optimism, Base, and Unichain. Arbitrum is the first of these deployments to use a distinct Safe address for the same 5 people | Part 1 + Part 2 |
@@ -46,6 +46,8 @@ A first pilot pass, deliberately mixing protocols never touched by this research
 | **Radiant Capital**, EmergencyAdmin | 5 owners, a complete subset of the 8-owner Dao Treasury Safe already tracked for Radiant Capital on Base: same protocol, different role and chain, partial signer reuse rather than a full match | Part 2 |
 | **Morpho Blue**, Morpho DAO Safe (owner of the Morpho singleton) | Identical 9-owner set, in identical order and with the identical 5-of-9 threshold, as the Morpho DAO Safe already tracked on Ethereum mainnet and Base; the raw `getOwners()` payloads match byte for byte, at a Safe address specific to Arbitrum. One of the 9 is Key F, already listed for Morpho and Angle | Part 1 + Part 2 |
 | **Lido**, Emergency Brakes / CircuitBreaker Committee | The identical 5-signer, 3-of-5 set already tracked on Lido's Ethereum Emergency Brakes and on Optimism and Base, and byte-for-byte the same raw `getOwners()` payload as Optimism's. It can freeze deposits and withdrawals on Arbitrum's wstETH bridge (49,150 wstETH), confirmed with `hasRole()` on-chain, but cannot reopen them or upgrade anything: that stays with Lido's governance executor. Lido documents the shared signer set itself; what is new here is the reach: 3 of the same 5 keys can halt the official bridge route in and out of Arbitrum, Optimism and Base at once, covering about 95,500 bridged wstETH (the tokens stay transferable on each L2; only bridging stops) | Part 1 + Part 2 *(re-read on 2026-11-02: two of the five signers were replaced between 15 and 31 October 2026; the same five are read on Arbitrum, Ethereum, Optimism and Base; neither signer who left is one of the keys counted in this report)* |
+
+Correction, read at 10:46Z on 7 Dec 2026, two nodes per chain: the Compound III pauseGuardian Safes on Ethereum, Base, Arbitrum, Polygon, Linea, Scroll and Mantle now have 11 owners at 5-of-11, the same 11 addresses on all seven. The "9-owner" counts for Compound III in this page come from earlier reads and are kept as written.
 
 </details>
 
@@ -81,7 +83,7 @@ The sixth pass (2026-10-05) added 11 protocols on Arbitrum, each confirmed on tw
 |---|---|---|
 | Aave V3, GOVERNANCE_GUARDIAN | Identical 9-owner set, same literal Safe address as Arbitrum, BNB Chain, and Scroll | Part 2 + Part 3 |
 | Curve Finance, Emergency DAO | Same literal Safe address as mainnet, 6 Superchain chains, and Arbitrum; identical 9 owners including Key B | Part 1 + Part 2 + Part 3 |
-| Compound III, pauseGuardian | Identical 9-owner set as mainnet's and Arbitrum's pauseGuardian, including the signer already linked to Resolv | Part 1 + Part 3 |
+| Compound III, pauseGuardian | Identical 9-owner set as mainnet's and Arbitrum's pauseGuardian, including the signer already linked to Resolv (now 5-of-11 with 11 owners, read 7 Dec 2026; see the correction below the first table) | Part 1 + Part 3 |
 | 1inch, Router V6 owner | Identical 5-owner set already shared across mainnet, Optimism, Base, Unichain, and Arbitrum | Part 1 + Part 2 + Part 3 |
 | Chainlink Data Feeds, ETH/USD owner | Identical 9-owner set already tracked on 4 Superchain chains and Arbitrum | Part 2 + Part 3 |
 | Beefy Finance, dev + treasury multisig | Identical 6 and 7-owner sets already shared on mainnet, 6 Superchain chains, and Arbitrum | Part 1 + Part 2 + Part 3 |
@@ -152,7 +154,7 @@ The sixth pass (2026-10-05) added 11 protocols on Arbitrum, each confirmed on tw
 | Protocol | What was found | Already tracked as |
 |---|---|---|
 | Aave V3, GOVERNANCE_GUARDIAN | Identical 9-owner set, a Linea-specific Safe address | Part 2 + Part 3 |
-| Compound III, pauseGuardian | Identical 9-owner set as mainnet's, Arbitrum's, and Polygon's pauseGuardian | Part 1 + Part 3 |
+| Compound III, pauseGuardian | Identical 9-owner set as mainnet's, Arbitrum's, and Polygon's pauseGuardian (now 5-of-11 with 11 owners, read 7 Dec 2026; see the correction below the first table) | Part 1 + Part 3 |
 | 1inch, Router V6 owner | Identical 5-owner set already shared everywhere else in this research | Part 1 + Part 2 + Part 3 |
 | Chainlink Data Feeds, ETH/USD owner | Identical 9-owner set already tracked elsewhere in this research | Part 2 + Part 3 |
 | Beefy Finance, dev + treasury multisig | Identical sets already shared elsewhere | Part 1 + Part 2 + Part 3 |
@@ -168,7 +170,7 @@ The sixth pass (2026-10-05) added 11 protocols on Arbitrum, each confirmed on tw
 | Protocol | What was found | Already tracked as |
 |---|---|---|
 | Aave V3, GOVERNANCE_GUARDIAN | Identical 9-owner set, same literal Safe address as Polygon, BNB Chain, and Arbitrum | Part 2 + Part 3 |
-| Compound III, pauseGuardian | Identical 9-owner set as mainnet's, Arbitrum's, Polygon's, and Linea's pauseGuardian | Part 1 + Part 3 |
+| Compound III, pauseGuardian | Identical 9-owner set as mainnet's, Arbitrum's, Polygon's, and Linea's pauseGuardian (now 5-of-11 with 11 owners, read 7 Dec 2026; see the correction below the first table) | Part 1 + Part 3 |
 | Chainlink Data Feeds, ETH/USD owner | Identical 9-owner set already tracked elsewhere in this research | Part 2 + Part 3 |
 | Beefy Finance, dev + treasury multisig | Identical sets already shared elsewhere | Part 1 + Part 2 + Part 3 |
 | API3, manager multisig | Same literal address, identical 8 owners | Part 1 + Part 2 + Part 3 |
@@ -201,7 +203,7 @@ Mantle (about $95M chain-level TVL at research time; the opening list of this Pa
 | Protocol | What was found | Already tracked as |
 |---|---|---|
 | Aave V3, GOVERNANCE_GUARDIAN | Identical 9-owner set, a Mantle-specific Safe address; also confirmed identical on Sonic the same day | Part 2 + Part 3 |
-| Compound III, pauseGuardian | Identical 9-owner set as mainnet's, Arbitrum's, Polygon's, Linea's, and Scroll's pauseGuardian | Part 1 + Part 3 |
+| Compound III, pauseGuardian | Identical 9-owner set as mainnet's, Arbitrum's, Polygon's, Linea's, and Scroll's pauseGuardian (now 5-of-11 with 11 owners, read 7 Dec 2026; see the correction below the first table) | Part 1 + Part 3 |
 | Beefy Finance, dev + treasury multisig | Different Safe addresses than every other chain this research tracks Beefy on, but byte-for-byte identical 6 and 7-owner sets to the ones already confirmed on Berachain and Sonic: same underlying people, different Safe | Part 1 + Part 2 + Part 3 |
 | API3, manager multisig | Same literal address, identical 8 owners | Part 1 + Part 2 + Part 3 |
 
